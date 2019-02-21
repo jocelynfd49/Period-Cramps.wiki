@@ -27,11 +27,17 @@ What other symptoms do girls have during their periods and during menstrual cram
 **Girls may have other symptoms, such as:**
 
 •	Nausea (feeling like you want to throw up)
+
 •	Vomiting (throwing up)
+
 •	Loose bowel movements/diarrhea
+
 •	Constipation
+
 •	Bloating in your belly area
+
 •	Headaches
+
 •	Lightheadedness (feeling faint)
 
 Sorting out the diet is a great way to reduce PMS symptoms, but sometimes it just isn’t enough. If it needs a helping hand to manage symptoms, and want to stick to natural remedies, it is always welcomed to stick to the natural remedies. This herbal remedy has always been safe for use in relieving PMS symptoms, including cramps, breast tenderness, bloating, irritability, and mood swings.
