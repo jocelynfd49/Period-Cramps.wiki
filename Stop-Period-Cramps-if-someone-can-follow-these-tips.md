@@ -12,7 +12,7 @@ During this time of the month women can try eating boiled food with less spice. 
 
 •	**[How to get rid of period pain](https://www.painfulperiods.in/blog/what-helps-menstrual-cramps-go-away-fast/)**
 
-![](data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==)
+![](https://justpaste.it/img/small/2ba861ae5b091fc87c3c969db6f21a3b.jpg)
 
 **Avoid Junks**
 
